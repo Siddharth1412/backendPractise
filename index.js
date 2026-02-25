@@ -1,6 +1,9 @@
 const express= require("express")
 const app = express()
 
+app.get("/",(req,response)=>{
+    response.json("Server is running on welcome page")
+})
 
 app.get("/welcome",(req,response)=>{
     response.json("Server is running on welcome page")
